@@ -5,7 +5,6 @@
 Two-way Google Drive sync for Linux, built on rclone bisync.
 
 [![CI](https://github.com/mrrubinos/mrdrive/actions/workflows/ci.yml/badge.svg)](https://github.com/mrrubinos/mrdrive/actions/workflows/ci.yml)
-[![Go Report Card](https://goreportcard.com/badge/github.com/mrrubinos/mrdrive)](https://goreportcard.com/report/github.com/mrrubinos/mrdrive)
 [![Release](https://img.shields.io/github/v/tag/mrrubinos/mrdrive?label=release)](https://github.com/mrrubinos/mrdrive/tags)
 [![License](https://img.shields.io/github/license/mrrubinos/mrdrive)](LICENSE)
 
